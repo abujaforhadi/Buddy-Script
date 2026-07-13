@@ -137,7 +137,7 @@ NEXT_PUBLIC_API_URL=https://your-backend-domain.com/api/v1
 Clone the repository:
 
 ```bash
-git clone YOUR_FRONTEND_GITHUB_REPOSITORY
+git clone https://github.com/abujaforhadi/Buddy-Script.git
 ```
 
 Navigate to the project directory:
